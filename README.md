@@ -69,6 +69,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1512-number-of-good-pairs](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1598-crawler-log-folder](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1598-crawler-log-folder) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1672-richest-customer-wealth](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1672-richest-customer-wealth) |
 | [1991-find-the-middle-index-in-array](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1991-find-the-middle-index-in-array) |
@@ -268,6 +269,7 @@
 | [1360-number-of-days-between-two-dates](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1360-number-of-days-between-two-dates) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [1544-make-the-string-great](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1544-make-the-string-great) |
+| [1598-crawler-log-folder](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1598-crawler-log-folder) |
 | [1768-merge-strings-alternately](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1768-merge-strings-alternately) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1844-replace-all-digits-with-characters) |
@@ -487,6 +489,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0682-baseball-game) |
 | [1544-make-the-string-great](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1544-make-the-string-great) |
+| [1598-crawler-log-folder](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
 |  |
 | ------- |
