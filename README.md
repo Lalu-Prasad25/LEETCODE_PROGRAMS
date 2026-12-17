@@ -267,6 +267,7 @@
 | [0796-rotate-string](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0796-rotate-string) |
 | [1360-number-of-days-between-two-dates](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1360-number-of-days-between-two-dates) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
+| [1544-make-the-string-great](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1544-make-the-string-great) |
 | [1768-merge-strings-alternately](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1768-merge-strings-alternately) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1844-replace-all-digits-with-characters) |
@@ -485,6 +486,7 @@
 | [0020-valid-parentheses](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0682-baseball-game) |
+| [1544-make-the-string-great](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1544-make-the-string-great) |
 ## Bracket Sequences
 |  |
 | ------- |
