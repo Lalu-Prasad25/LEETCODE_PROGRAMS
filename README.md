@@ -54,6 +54,7 @@
 | [0682-baseball-game](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0682-baseball-game) |
 | [0692-top-k-frequent-words](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0692-top-k-frequent-words) |
 | [0724-find-pivot-index](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0746-min-cost-climbing-stairs) |
 | [0877-stone-game](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0881-boats-to-save-people) |
@@ -488,6 +489,7 @@
 | [0020-valid-parentheses](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0739-daily-temperatures) |
 | [1544-make-the-string-great](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1598-crawler-log-folder) |
 ## Bracket Sequences
@@ -684,4 +686,8 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0877-stone-game) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
