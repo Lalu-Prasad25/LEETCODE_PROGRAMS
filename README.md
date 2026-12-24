@@ -266,6 +266,7 @@
 | [0443-string-compression](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0443-string-compression) |
 | [0451-sort-characters-by-frequency](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0451-sort-characters-by-frequency) |
 | [0520-detect-capital](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0520-detect-capital) |
+| [0649-dota2-senate](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0680-valid-palindrome-ii) |
 | [0692-top-k-frequent-words](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0692-top-k-frequent-words) |
 | [0771-jewels-and-stones](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0771-jewels-and-stones) |
@@ -296,6 +297,7 @@
 | [0055-jump-game](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0055-jump-game) |
 | [0334-increasing-triplet-subsequence](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0605-can-place-flowers) |
+| [0649-dota2-senate](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0649-dota2-senate) |
 | [0680-valid-palindrome-ii](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0881-boats-to-save-people) |
 | [1323-maximum-69-number](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1323-maximum-69-number) |
@@ -696,4 +698,8 @@
 | ------- |
 | [0496-next-greater-element-i](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0739-daily-temperatures) |
+## Queue
+|  |
+| ------- |
+| [0649-dota2-senate](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0649-dota2-senate) |
 <!---LeetCode Topics End-->
