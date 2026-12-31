@@ -684,11 +684,13 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0199-binary-tree-right-side-view](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0199-binary-tree-right-side-view) |
 | [1267-count-servers-that-communicate](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0199-binary-tree-right-side-view) |
 | [1267-count-servers-that-communicate](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/1267-count-servers-that-communicate) |
 ## Zero-Sum Game
 |  |
@@ -707,8 +709,10 @@
 |  |
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0199-binary-tree-right-side-view) |
 ## Binary Tree
 |  |
 | ------- |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
+| [0199-binary-tree-right-side-view](https://github.com/Lalu-Prasad25/LEETCODE_PROGRAMS/tree/master/0199-binary-tree-right-side-view) |
 <!---LeetCode Topics End-->
